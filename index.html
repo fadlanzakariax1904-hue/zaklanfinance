@@ -260,7 +260,7 @@ const DEFAULT_BISNIS=[
 const emptyData=()=>({bisnis:[],produk:[],komponen:[],pendapatan:[],pengeluaran:[]});
 
 /* ---------- state ---------- */
-let API_URL=(LS.get('zf_api','')||CONFIG.API_URL||'').trim();
+let API_URL=(LS.get('zf_api','')||'https://script.google.com/macros/s/AKfycbx5cT5hZ2jXRjWOQr9Ac2MS5i4PvQzWDprkdRTO374JElTTe8S_mLhLd0ATC8REvfgH/exec').trim();
 let PIN=LS.get('zf_pin','')||'';
 const isRemote=()=>!!API_URL;
 let D=emptyData();
